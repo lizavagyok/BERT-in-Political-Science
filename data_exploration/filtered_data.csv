@@ -1,0 +1,6 @@
+elections,speech_id,politician,date (YYYY-MM-DD),location,paragraph,text,text_el,criticism_or_agenda_human,topic_human,sentiment_human
+1st Elections 2023-05-21,Mitsotakis_2023_04_22_Chania,Mitsotakis,2023-04-22,Chania,68,How do we do this? With our vo...,Πώς θα το κάνουμε αυτό; Με την...,political agenda,elections,0.75
+1st Elections 2023-05-21,Tsipras_2023_05_14_Agrinio,Tsipras,2023-05-14,Agrinio,37,Today Agrinio judged the victo...,Σήμερα το Αγρίνιο έκρινε την π...,political agenda,elections,0.6
+2nd Elections 2023-06-25,Koutsoumpas_2023_06_08_Toumpa,Koutsoumpas,2023-06-08,Toumpa,2,Now they cannot blackmail in t...,Τώρα δεν μπορούν να εκβιάσουν ...,criticism,elections,0.2
+1st Elections 2023-05-21,Mitsotakis_2023_05_15_Heraklion,Mitsotakis,2023-05-15,Heraklion,5,We know what it means for grow...,Γνωρίζουμε τι σημαίνει η ανάπτ...,political agenda,economy,0.8
+1st Elections 2023-05-21,Tsipras_2023_05_15_Giannena,Tsipras,2023-05-15,Giannena,16,It leaves us with a fourth wou...,Μας αφήνει κι ένα τέταρτο τραύ...,criticism,employment,-0.8

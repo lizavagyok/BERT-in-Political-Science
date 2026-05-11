@@ -1,0 +1,6 @@
+elections,speech_id,politician,date (YYYY-MM-DD),location,paragraph,text,text_el,criticism_or_agenda_human,topic_human,sentiment_human
+1st Elections 2023-05-21,Androulakis_2023_04_23_Trikala,Androulakis,2023-04-23,Trikala,9,They say we have no seats. 15 ...,Λένε ότι δεν έχουμε θέσεις. 15...,political agenda,transparency,0.0
+1st Elections 2023-05-21,Mitsotakis_2023_05_12_Mytilini,Mitsotakis,2023-05-12,Mytilini,7,"But, friends, the next four ye...","Όμως, φίλες και φίλοι, η επόμε...",political agenda,economy,0.7
+1st Elections 2023-05-21,Koutsoumpas_2023_04_27_Lesvos,Koutsoumpas,2023-04-27,Lesvos,18,We are proud of the attitude o...,Είμαστε περήφανοι για τη στάση...,political agenda,migration,0.6
+2nd Elections 2023-06-25,Tsipras_2023_06_14_Ierapetra,Tsipras,2023-06-14,Ierapetra,30,Banks seem to have excess prof...,Τράπεζες που δείχνουν πάλι να ...,political agenda,debt,-0.6
+2nd Elections 2023-06-25,Koutsoumpas_2023_06_18_Nea_Ionia,Koutsoumpas,2023-06-18,Nea Ionia,3,Anger towards those who appare...,"Οργή για αυτούς που από ό,τι φ...",criticism,migration,-0.76
